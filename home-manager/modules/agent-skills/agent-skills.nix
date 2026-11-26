@@ -44,6 +44,14 @@
       subdir = "skills";
       idPrefix = "awesome-copilot";
     };
+    sources.mattpocock-productivity = {
+      input = "mattpocock";
+      subdir = "skills/productivity";
+    };
+    sources.solidcraft = {
+      input = "solidcraft";
+      subdir = ".agents/skills";
+    };
     skills.enable = [
       "my-skills/nix-development"
       "laravel/starter-kit-upgrade"
@@ -61,6 +69,28 @@
       "awesome-copilot/refactor"
       "awesome-copilot/review-and-refactor"
       "awesome-copilot/security-review"
+      "grill-me"
+      "solidcraft-contributing"
+      "solidcraft-file-pr"
+      "solidcraft-babysit-pr"
+      "solidcraft-full-stop"
+      "solidcraft-takeover"
+      "solidcraft-modernize"
+      "solidcraft-ground-rules"
+      "solidcraft-crash-safety"
+      "solidcraft-commands"
+      "solidcraft-layers"
+      "solidcraft-ui"
+      "solidcraft-shared-controls"
+      "solidcraft-ui-text"
+      "solidcraft-file-formats"
+      "solidcraft-preferences"
+      "solidcraft-kernel-rules"
+      "solidcraft-repro-first"
+      "solidcraft-tests"
+      "solidcraft-performance"
+      "solidcraft-packaging"
+      "solidcraft-agent-tools"
     ];
   };
 }

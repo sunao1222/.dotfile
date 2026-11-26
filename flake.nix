@@ -78,6 +78,10 @@
       url = "github:anthropics/skills";
       flake = false;
     };
+    mattpocock = {
+      url = "github:mattpocock/skills";
+      flake = false;
+    };
 
     niri = {
       url = "github:niri-wm/niri";
