@@ -16,6 +16,7 @@
     ./modules/discord/discord.nix
     ./modules/ghostty/ghostty.nix
     ./modules/git/git.nix
+    ./modules/gpg/gpg.nix
     ./modules/im/im.nix
     ./modules/mcp-server/mcp-server.nix
     ./modules/ncspot/ncspot.nix

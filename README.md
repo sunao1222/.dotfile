@@ -110,6 +110,7 @@ home-manager switch --flake .#myHome
 ### 設定を変更するとき
 
 - ユーザー名やホスト出力は [`flake.nix`](flake.nix)、システム共通設定は [`nixos/configuration.nix`](nixos/configuration.nix)、ユーザー環境は [`home-manager/home.nix`](home-manager/home.nix) からたどれます。
+- GnuPG の設定は [`gpg.nix`](home-manager/modules/gpg/gpg.nix) の `programs.gpg.settings` で管理し、Home Manager が `~/.gnupg/gpg.conf` を生成します。
 - 別のユーザー・マシン向けには、ホストのハードウェア設定に加えて、Git のユーザー情報、Firefox の検索先、画面出力、壁紙のパスなども見直してください。[`torrc`](home-manager/modules/web-browser/torrc) にも別ユーザーの絶対パスとネットワーク無効化の設定があります。
 - 依存する入力のリビジョンは [`flake.lock`](flake.lock) で固定しています。すべての入力を更新する場合は `nix flake update` を実行し、ロックファイルの差分を確認してから各構成を適用してください。
 - Git 管理下の Flake では、新しく追加した設定ファイルを評価に含めるため、先に `git add` してください。
