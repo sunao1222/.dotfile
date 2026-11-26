@@ -33,13 +33,6 @@
     "xe"
   ];
   boot.extraModulePackages = [ ];
-  # boot.kernelPatches = [ {
-  #   name = "LEAudio-config";
-  #   patch = null;
-  #   extraConfig = ''
-  #     BT_ISO y
-  #     '';
-  # } ];
 
   fileSystems."/" = {
     device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
