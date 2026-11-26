@@ -34,9 +34,32 @@
   ];
   boot.extraModulePackages = [ ];
 
-  fileSystems."/" = {
-    device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
-    fsType = "ext4";
+  # fileSystems."/" = {
+  #   device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
+  #   fsType = "ext4";
+  # };
+
+  fileSystems = {
+    "/" = {
+      device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
+      fsType = "btrfs";
+      options = [ "compress=zstd" ];
+    };
+    "/home" = {
+      device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
+      fsType = "btrfs";
+      options = [ "compress=zstd" ];
+    };
+    "/nix" = {
+      device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
+      fsType = "btrfs";
+      options = [ "compress=zstd" "noatime" ];
+    };
+    "/swap" = {
+      device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
+      fsType = "btrfs";
+      options = [ "noatime" ];
+    };
   };
 
   fileSystems."/boot" = {
@@ -48,9 +71,24 @@
     ];
   };
 
-  swapDevices = [
-    { device = "/dev/disk/by-uuid/4b2fad4d-3a29-4087-aa33-07fdfb21dc4d"; }
-  ];
+  swapDevices = [{
+    device = "/dev/disk/by-uuid/4b2fad4d-3a29-4087-aa33-07fdfb21dc4d";
+    size = 8*1024;
+  } ];
+
+  services.btrfs = {
+    autoScrub.enable = true;
+    interval = "weekly";
+  };
+
+  services.beesd.filesystems = {
+    root = {
+      spec = "LABEL=root";
+      hashTableSizeMB = 2048;
+      verbosity = "crit";
+      extraOptions = [ "--loadavg-target" "5.0" ];
+    };
+  };
 
   # Enables DHCP on each ethernet and wireless interface. In case of scripted networking
   # (the default) this is the recommended approach. When using systemd-networkd it's
