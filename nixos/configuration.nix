@@ -34,20 +34,6 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-  hardware = {
-    bluetooth = {
-      enable = true;
-      powerOnBoot = true;
-      settings = {
-        General = {
-          # ControllerMode = "le";
-          # Experimental = true;
-          # KernelExperimental = "6fbaf188-05e0-496a-9885-d6ddfdb4e03e";
-        };
-      };
-    };
-  };
-
   networking.hostName = "${nixosConfigurationName}"; # Define your hostname.
   # Pick only one of the below networking options.
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
