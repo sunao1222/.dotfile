@@ -151,6 +151,10 @@
       url = "github:sunao1222/tiny?ref=feature/tui-server-channel-groups";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
+    solidcraft = {
+      url = "github:tangency-labs/solidcraft";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
     nix-flatpak = {
       url = "github:gmodena/nix-flatpak/?ref=latest";
     };

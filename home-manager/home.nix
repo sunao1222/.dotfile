@@ -49,6 +49,7 @@
 
   home.packages = with pkgs; [
     inputs.mermark-editor.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.solidcraft.packages.${pkgs.stdenv.hostPlatform.system}.default
     anytype
     blender
     brightnessctl

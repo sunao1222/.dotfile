@@ -1329,6 +1329,7 @@
         "opencode": "opencode",
         "pi": "pi",
         "serpantinum": "serpantinum",
+        "solidcraft": "solidcraft",
         "tiny": "tiny",
         "walker": "walker",
         "wezterm": "wezterm",
@@ -1471,6 +1472,26 @@
       "original": {
         "owner": "ilyamiro",
         "repo": "Ski",
+        "type": "github"
+      }
+    },
+    "solidcraft": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795590965,
+        "narHash": "sha256-h9+nMjL+xzf5dCAtsLdYt1vPRMRThRWqLwriVAu1UoQ=",
+        "owner": "tangency-labs",
+        "repo": "solidcraft",
+        "rev": "cd1d2449b694fc27893f66856769c64862c865ea",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tangency-labs",
+        "repo": "solidcraft",
         "type": "github"
       }
     },
