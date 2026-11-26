@@ -6,9 +6,14 @@
 
   programs.agent-skills = {
     enable = true;
-    targets.agents = {
-      enable = true;
-      flatten = true;
+    targets = {
+      agents = {
+        enable = true;
+        flatten = true;
+      };
+      claude = {
+        enable = true;
+      };
     };
     sources.i-have-adhd = {
       input = "i-have-adhd";
