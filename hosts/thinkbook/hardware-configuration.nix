@@ -33,6 +33,10 @@
     "xe"
   ];
   boot.extraModulePackages = [ ];
+  boot.kernelParams = [
+    "i915.force_probe=!7d55"
+    "xe.force_probe=7d55"
+  ];
 
   # fileSystems."/" = {
   #   device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
