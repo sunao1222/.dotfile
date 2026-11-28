@@ -13,7 +13,7 @@
       statusLine.preset = "nerd";
       theme.dark = "dark-tokyo-night";
       tui.vimMode = true;
-      modelRoles.default = "openai-codex/gpt-6.1-terra";
+      modelRoles.default = "openai-codex/gpt-6.2-sol";
       symbolPreset = "nerd";
       composer.shape = "borderless";
       setupVersion = 2;
