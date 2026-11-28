@@ -38,61 +38,56 @@
     "xe.force_probe=7d55"
   ];
 
-  # fileSystems."/" = {
-  #   device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
-  #   fsType = "ext4";
-  # };
+  fileSystems."/" =
+    { device = "/dev/disk/by-uuid/b2c24979-f92d-4d3b-85b6-e439a693fdac";
+      fsType = "btrfs";
+      options = [ "subvol=root" "compress=zstd" ];
+    };
 
-  fileSystems = {
-    "/" = {
-      device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
+  fileSystems."/home" =
+    { device = "/dev/disk/by-uuid/b2c24979-f92d-4d3b-85b6-e439a693fdac";
       fsType = "btrfs";
-      options = [ "compress=zstd" ];
+      options = [ "subvol=home" "compress=zstd" ];
     };
-    "/home" = {
-      device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
+
+  fileSystems."/nix" =
+    { device = "/dev/disk/by-uuid/b2c24979-f92d-4d3b-85b6-e439a693fdac";
       fsType = "btrfs";
-      options = [ "compress=zstd" ];
+      options = [ "subvol=nix" "compress=zstd" "noatime" ];
     };
-    "/nix" = {
-      device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
-      fsType = "btrfs";
-      options = [ "compress=zstd" "noatime" ];
-    };
-    "/swap" = {
-      device = "/dev/disk/by-uuid/a46df9dc-bc06-4f85-93db-1eb9c3708804";
+
+  fileSystems."/swap" =
+    { device = "/dev/disk/by-uuid/b2c24979-f92d-4d3b-85b6-e439a693fdac";
       fsType = "btrfs";
       options = [ "noatime" ];
     };
-  };
 
-  fileSystems."/boot" = {
-    device = "/dev/disk/by-uuid/48EE-0E84";
-    fsType = "vfat";
-    options = [
-      "fmask=0022"
-      "dmask=0022"
-    ];
-  };
+  fileSystems."/boot" =
+    { device = "/dev/disk/by-uuid/12CE-A600";
+      fsType = "vfat";
+      options = [ "fmask=0022" "dmask=0022" ];
+    };
 
   swapDevices = [{
-    device = "/dev/disk/by-uuid/4b2fad4d-3a29-4087-aa33-07fdfb21dc4d";
+    device = "/swap/swapfile";
     size = 8*1024;
-  } ];
+  }];
 
   services.btrfs = {
-    autoScrub.enable = true;
-    interval = "weekly";
-  };
-
-  services.beesd.filesystems = {
-    root = {
-      spec = "LABEL=root";
-      hashTableSizeMB = 2048;
-      verbosity = "crit";
-      extraOptions = [ "--loadavg-target" "5.0" ];
+    autoScrub = {
+      enable = true;
+      interval = "weekly";
     };
   };
+
+  # services.beesd.filesystems = {
+  #   root = {
+  #     spec = "LABEL=root";
+  #     hashTableSizeMB = 2048;
+  #     verbosity = "crit";
+  #     extraOptions = [ "--loadavg-target" "5.0" ];
+  #   };
+  # };
 
   # Enables DHCP on each ethernet and wireless interface. In case of scripted networking
   # (the default) this is the recommended approach. When using systemd-networkd it's
