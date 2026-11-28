@@ -81,6 +81,10 @@ in
       };
     };
 
+    gh-dash = {
+      enable = true;
+    };
+
     lazygit = {
       enable = true;
       settings = {
