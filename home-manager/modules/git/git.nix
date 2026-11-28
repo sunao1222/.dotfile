@@ -65,8 +65,9 @@ in
       enable = true;
       settings = {
         user.name = "sunao1222";
-        user.email = "g024c1054@g.neec.ac.jp";
+        user.email = "mail@sunao1222.net";
         init.defaultBranch = "main";
+        commit.gpgsign = true;
       };
     };
 
