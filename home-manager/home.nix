@@ -49,7 +49,7 @@
   programs.home-manager.enable = true;
 
   home.packages = with pkgs; [
-    inputs.mermark-editor.packages.${pkgs.stdenv.hostPlatform.system}.default
+    # inputs.mermark-editor.packages.${pkgs.stdenv.hostPlatform.system}.default
     anytype
     blender
     brightnessctl
