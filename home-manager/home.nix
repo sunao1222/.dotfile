@@ -28,6 +28,7 @@
     ./modules/pi/pi.nix
     ./modules/prismlauncher/prismlauncher.nix
     # ./modules/rpi-imager/rpi-imager.nix
+    ./modules/solidcraft/solidcraft.nix
     ./modules/ssh/ssh.nix
     ./modules/taskwarrior/taskwarrior.nix
     ./modules/tiny/tiny.nix
@@ -49,7 +50,6 @@
 
   home.packages = with pkgs; [
     inputs.mermark-editor.packages.${pkgs.stdenv.hostPlatform.system}.default
-    inputs.solidcraft.packages.${pkgs.stdenv.hostPlatform.system}.default
     anytype
     blender
     brightnessctl
