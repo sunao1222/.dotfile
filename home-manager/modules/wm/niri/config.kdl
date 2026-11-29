@@ -117,7 +117,7 @@ output "HDMI-A-1" {
 }
 
 output "DP-3" {
-  mode "3840x2160@144"
+  mode "3840x2160@159.975"
   scale 1.5
   transform "normal"
   position x=0 y=0
