@@ -50,11 +50,9 @@
 
   home.packages = with pkgs; [
     # inputs.mermark-editor.packages.${pkgs.stdenv.hostPlatform.system}.default
-    anytype
     blender
     brightnessctl
     calcurse
-    davinci-resolve
     drawio
     element-desktop
     feishin
