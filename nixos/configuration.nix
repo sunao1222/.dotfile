@@ -16,6 +16,7 @@
   imports = [
     ./modules/audio.nix
     ./modules/dbus.nix
+    ./modules/dtv-nix.nix
     ./modules/dux-greeter.nix
     ./modules/flatpak.nix
     ./modules/game.nix

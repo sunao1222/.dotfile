@@ -159,6 +159,10 @@
       url = "github:tangency-labs/solidcraft";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
+    dtv-nix = {
+      url = "github:yasamari/dtv-nix";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
     nix-flatpak = {
       url = "github:gmodena/nix-flatpak/?ref=latest";
     };
