@@ -16,19 +16,55 @@
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/disk/by-uuid/d08abf33-e638-4079-af1f-4e8ad9b3fee7";
-      fsType = "ext4";
+    { device = "/dev/disk/by-uuid/93071a26-0f24-45bc-a7da-a449ee56d5a7";
+      fsType = "btrfs";
+      options = [ "subvol=root" "compress=zstd" ];
+    };
+
+  fileSystems."/home" =
+    { device = "/dev/disk/by-uuid/93071a26-0f24-45bc-a7da-a449ee56d5a7";
+      fsType = "btrfs";
+      options = [ "subvol=home" "compress=zstd" ];
+    };
+
+  fileSystems."/nix" =
+    { device = "/dev/disk/by-uuid/93071a26-0f24-45bc-a7da-a449ee56d5a7";
+      fsType = "btrfs";
+      options = [ "subvol=nix" "compress=zstd" "noatime" ];
+    };
+
+  fileSystems."/swap" =
+    { device = "/dev/disk/by-uuid/93071a26-0f24-45bc-a7da-a449ee56d5a7";
+      fsType = "btrfs";
+      options = [ "noatime" ];
     };
 
   fileSystems."/boot" =
-    { device = "/dev/disk/by-uuid/A4B6-7336";
+    { device = "/dev/disk/by-uuid/D548-6202";
       fsType = "vfat";
       options = [ "fmask=0022" "dmask=0022" ];
     };
 
-  swapDevices =
-    [ { device = "/dev/disk/by-uuid/9bd10348-e0d1-4716-b7a9-fda064ba4d78"; }
-    ];
+  swapDevices = [{
+    device = "/swap/swapfile";
+    size = 8*1024;
+  }];
+
+  services.btrfs = {
+    autoScrub = {
+      enable = true;
+      interval = "weekly";
+    };
+  };
+
+  # services.beesd.filesystems = {
+  #   root = {
+  #     spec = "LABEL=root";
+  #     hashTableSizeMB = 2048;
+  #     verbosity = "crit";
+  #     extraOptions = [ "--loadavg-target" "5.0" ];
+  #   };
+  # };
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.cpu.intel.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
