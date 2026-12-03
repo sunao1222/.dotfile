@@ -101,6 +101,7 @@
 
   hardware = {
     cpu.intel.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
+    cpu.intel.npu.enable = true;
     graphics = {
       enable = true;
       extraPackages = with pkgs; [
@@ -122,6 +123,15 @@
           # KernelExperimental = "6fbaf188-05e0-496a-9885-d6ddfdb4e03e";
         };
       };
+    };
+  };
+
+  # 指紋認証
+  services.fprintd = {
+    enable = true;
+    tod = {
+      enable = true;
+      driver = pkgs.libfprint-2-tod1-goodix;
     };
   };
 
