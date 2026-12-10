@@ -1425,6 +1425,23 @@
         "type": "github"
       }
     },
+    "rex": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796705055,
+        "narHash": "sha256-K+xslF2gFmIvOMWey2a3aasoc1PM9VrMNBxrpXWfC1o=",
+        "type": "tarball",
+        "url": "https://pkgs.superlogical.com/rex/nix/snapshot/1.0.2-snapshot.3091.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://pkgs.superlogical.com/rex/nix/snapshot.tar.gz"
+      }
+    },
     "root": {
       "inputs": {
         "agent-skills": "agent-skills",
@@ -1464,6 +1481,7 @@
         "openchamber": "openchamber",
         "opencode": "opencode",
         "pi": "pi",
+        "rex": "rex",
         "serpantinum": "serpantinum",
         "solidcraft": "solidcraft",
         "tiny": "tiny",

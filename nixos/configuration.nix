@@ -24,6 +24,7 @@
     ./modules/open-webui.nix
     ./modules/podman.nix
     ./modules/proxychains.nix
+    ./modules/rex.nix
     ./modules/tailscale.nix
     ./modules/tftpd.nix
     ./modules/tor.nix
