@@ -216,6 +216,15 @@
           modules = [
             ./nixos/configuration.nix
             ./hosts/miyo-chan/hardware-configuration.nix
+            inputs.home-manager.nixosModules.default
+            {
+              home-manager = {
+                useGlobalPkgs = true;
+                useUserPackages = true;
+                extraSpecialArgs = { inherit inputs username spkgs; }; #If you want access to inputs in your home.nix
+                users.${username} = ./home-manager/home.nix; # replace <USERNAME> with your actual username
+              };
+            }
           ];
         };
       };
