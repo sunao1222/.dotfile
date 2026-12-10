@@ -35,6 +35,7 @@
     ./modules/trayscale/trayscale.nix
     ./modules/web-browser/web-browser.nix
     ./modules/wezterm/wezterm.nix
+    ./modules/wine/wine.nix
     ./modules/wm/wm.nix
     ./modules/yazi/yazi.nix
     ./modules/zsh/zsh.nix
