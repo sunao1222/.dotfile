@@ -405,6 +405,15 @@
 
   programs.nix-ld.enable = true;
 
+  services.openssh = {
+    enable = true;
+    openFirewall = true;
+    settings = {
+      UseDns = true;
+      PasswordAuthentication = false;
+    };
+  };
+
   system.stateVersion = "25.11"; # Did you read the comment?
 
   nix = {
