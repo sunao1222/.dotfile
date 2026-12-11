@@ -12,6 +12,7 @@
       font-family = "HackGen Console NF";
       font-size = 13;
       theme = "TokyoNight Moon";
+      background-opacity = 0.75;
       window-decoration = "none";
       window-padding-x = 6;
       window-padding-y = 6;
