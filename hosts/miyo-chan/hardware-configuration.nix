@@ -83,13 +83,6 @@
     bluetooth = {
       enable = true;
       powerOnBoot = true;
-      settings = {
-        General = {
-          # ControllerMode = "le";
-          # Experimental = true;
-          # KernelExperimental = "6fbaf188-05e0-496a-9885-d6ddfdb4e03e";
-        };
-      };
     };
   };
 
