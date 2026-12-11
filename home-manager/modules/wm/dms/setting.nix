@@ -223,6 +223,8 @@ in
   spotlightSectionViewModes = {
     apps = "list";
   };
+  niriOverviewLauncherStyle = "spotlight";
+  launcherStyle = "spotlight";
   spotlightBarShowModeChips = false;
   dashTabs = [
     {
