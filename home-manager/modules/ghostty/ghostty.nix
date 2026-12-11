@@ -21,9 +21,10 @@
       cursor-style = "block";
       cursor-style-blink = false;
       quick-terminal-position = "top";
+      quick-terminal-size = "33%";
       quick-terminal-keyboard-interactivity = "exclusive";
       keybind = [
-        "global:super+f12=toggle_quick_terminal"
+        "global:super+shift+enter=toggle_quick_terminal"
       ];
     };
   };
