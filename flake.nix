@@ -41,11 +41,11 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     opencode = {
-      url = "github:anomalyco/opencode/pull/55494/head";
+      url = "github:anomalyco/opencode";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     openchamber = {
-      url = "github:openchamber/openchamber/pull/5154/head";
+      url = "github:openchamber/openchamber";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
       inputs.opencode.follows = "opencode";
     };
