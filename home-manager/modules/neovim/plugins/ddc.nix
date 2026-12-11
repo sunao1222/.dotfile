@@ -15,7 +15,7 @@ let
       owner = "Shougo";
       repo = "ddc-source-lsp";
       rev = "master";
-      sha256 = "Hr3srWmgwT8uQVwi0pAv9qFiQ0FGaZh0cS3xgpfoW3k=";
+      hash = "sha256-6Z7Lo79bl8y/+P3e6Z3WtlMMXDqW4BhyoAUDtlCC5uo=";
     };
   };
   ddc-source-around = pkgs.vimUtils.buildVimPlugin {
@@ -33,7 +33,7 @@ let
       owner = "LumaKernel";
       repo = "ddc-source-file";
       rev = "master";
-      sha256 = "i2xONLkWO98hMVrmntPFezUvVMWsZAYyolIL8bEgBbQ=";
+      hash = "sha256-2ITMEbx390s1iRxJs/7IyqzIfSY+IfVJ9gyq8WNPaS8=";
     };
   };
   ddc-filter-converter_remove_overlap = pkgs.vimUtils.buildVimPlugin {
