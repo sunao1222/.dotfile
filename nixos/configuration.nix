@@ -402,6 +402,7 @@
     settings = {
       UseDns = true;
       PasswordAuthentication = false;
+      StreamLocalBindUnlink = true;
     };
   };
 
