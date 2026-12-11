@@ -62,7 +62,6 @@
 
   home.packages = with pkgs; [
     python3
-    go
     jq
     libnotify
     xdg-utils
