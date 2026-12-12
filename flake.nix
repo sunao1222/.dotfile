@@ -205,6 +205,15 @@
           modules = [
             ./nixos/configuration.nix
             ./hosts/thinkbook/hardware-configuration.nix
+            inputs.home-manager.nixosModules.default
+            {
+              home-manager = {
+                useGlobalPkgs = true;
+                useUserPackages = true;
+                extraSpecialArgs = { inherit inputs username spkgs; }; #If you want access to inputs in your home.nix
+                users.${username} = ./home-manager/home.nix; # replace <USERNAME> with your actual username
+              };
+            }
           ];
         };
         miyo-chan = inputs.nixpkgs-unstable.lib.nixosSystem {
