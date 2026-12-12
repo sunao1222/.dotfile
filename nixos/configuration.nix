@@ -217,27 +217,24 @@
   # services.libinput.enable = true;
 
   # Define a user account. Don't forget to set a password with ‘passwd’.
-  users.users.${username} = {
-    isNormalUser = true;
-    shell = pkgs.zsh;
-    createHome = true;
-    uid = 1000;
-    extraGroups = [
-      "dialout"
-      "docker"
-      "kvm"
-      "libvirtd"
-      "lp"
-      "networkmanager"
-      "wheel"
-      "audio"
-      "wireshark"
-    ];
-    packages = [
-      pkgs.remmina
-      # pkgs.zoom-us
-      pkgs.gns3-gui
-    ];
+  users.users = {
+    ${username} = {
+      isNormalUser = true;
+      shell = pkgs.zsh;
+      createHome = true;
+      uid = 1000;
+      extraGroups = [
+        "dialout"
+        "docker"
+        "kvm"
+        "libvirtd"
+        "lp"
+        "networkmanager"
+        "wheel"
+        "audio"
+        "wireshark"
+      ];
+    };
   };
 
   environment.systemPackages = [
