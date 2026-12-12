@@ -111,5 +111,6 @@
     sshKeys = [ "89BF9B1DE72B3EECA77B7FF7F065059FAA174B16" ];
     enableZshIntegration = true;
     enableSshSupport = true;
+    enableExtraSocket = true;
   };
 }
