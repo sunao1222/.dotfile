@@ -51,7 +51,6 @@ in
     niri-scratchpad
     # https://wiki.nixos.org/wiki/Secret_Service
     # pkgs.gcr_4
-    pkgs.nautilus
     # pkgs.polkit_gnome
     pkgs.wl-clipboard-rs
     pkgs.valent

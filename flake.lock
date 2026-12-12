@@ -241,6 +241,22 @@
         "type": "github"
       }
     },
+    "dank-qml-common_4": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797003497,
+        "narHash": "sha256-zCeVzrJRZ/1F9pCQ9uYewT/fhr4MBnCJ6pYNxPm6JAg=",
+        "owner": "duxlabs-dev",
+        "repo": "dux-qml-common",
+        "rev": "c2bc2df44ca1fc2b8247b40fbefc4b5e1393ea86",
+        "type": "github"
+      },
+      "original": {
+        "owner": "duxlabs-dev",
+        "repo": "dux-qml-common",
+        "type": "github"
+      }
+    },
     "dms": {
       "inputs": {
         "dank-qml-common": "dank-qml-common",
@@ -346,6 +362,28 @@
         "type": "github"
       }
     },
+    "dux-files": {
+      "inputs": {
+        "dank-qml-common": "dank-qml-common_3",
+        "dux-qt-base": "dux-qt-base_2",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797067538,
+        "narHash": "sha256-M6DEAhLdE8EPnzh5Uks4Nz424X/nwRl2jfotpZP7g00=",
+        "owner": "duxlabs-dev",
+        "repo": "dux-files",
+        "rev": "20e75468069bd692166ca0e4d7c594875e2d7532",
+        "type": "github"
+      },
+      "original": {
+        "owner": "duxlabs-dev",
+        "repo": "dux-files",
+        "type": "github"
+      }
+    },
     "dux-gop": {
       "inputs": {
         "nixpkgs": [
@@ -368,8 +406,8 @@
     },
     "dux-greeter": {
       "inputs": {
-        "dank-qml-common": "dank-qml-common_3",
-        "dux-qt-base": "dux-qt-base_2",
+        "dank-qml-common": "dank-qml-common_4",
+        "dux-qt-base": "dux-qt-base_3",
         "nixpkgs": [
           "nixpkgs"
         ]
@@ -410,6 +448,27 @@
       }
     },
     "dux-qt-base_2": {
+      "inputs": {
+        "nixpkgs": [
+          "dux-files",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797063897,
+        "narHash": "sha256-AaulV8zK1kSYvCPBnbLzofoMsOVVupyWfDx7YdkWoFU=",
+        "owner": "duxlabs-dev",
+        "repo": "dux-qt-base",
+        "rev": "bd5007cdabcd33ad21a600f914a3fd0502383839",
+        "type": "github"
+      },
+      "original": {
+        "owner": "duxlabs-dev",
+        "repo": "dux-qt-base",
+        "type": "github"
+      }
+    },
+    "dux-qt-base_3": {
       "inputs": {
         "nixpkgs": [
           "dux-greeter",
@@ -1499,6 +1558,7 @@
         "dms-plugin-registry": "dms-plugin-registry",
         "dtv-nix": "dtv-nix",
         "dux-calendar": "dux-calendar",
+        "dux-files": "dux-files",
         "dux-gop": "dux-gop",
         "dux-greeter": "dux-greeter",
         "dux-search": "dux-search",

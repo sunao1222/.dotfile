@@ -2,10 +2,11 @@
 {
   imports = [
     inputs.dms.homeModules.dank-material-shell
-    inputs.dms-plugin-registry.nixosModules.default
-    inputs.dux-search.homeModules.default
-    inputs.dux-calendar.homeModules.default
     inputs.dms.homeModules.niri
+    inputs.dms-plugin-registry.nixosModules.default
+    inputs.dux-calendar.homeModules.default
+    inputs.dux-files.homeModules.default
+    inputs.dux-search.homeModules.default
   ];
 
   programs.dank-material-shell = {
@@ -58,6 +59,22 @@
   programs.dank-calendar = {
     enable = true;
     systemd.enable = true;
+  };
+  programs.dux-files = {
+    enable = true;
+    package = inputs.dux-files.packages.${pkgs.stdenv.hostPlatform.system}.default;
+    systemd = {
+      enable = true;
+      restartIfChanged = true;
+    };
+    portal = {
+      enable = true;
+      preferred = true;
+      desktop = "niri";
+    };
+    settings = {
+      vimKeys = true;
+    };
   };
 
   home.packages = with pkgs; [

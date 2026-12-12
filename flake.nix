@@ -128,6 +128,10 @@
       url = "github:duxlabs-dev/dux-calendar?ref=stable-2.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    dux-files = {
+      url = "github:duxlabs-dev/dux-files";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     serpantinum = {
       url = "github:ilyamiro/serpantinum";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
