@@ -238,7 +238,6 @@
   };
 
   environment.systemPackages = [
-    pkgs.rpi-imager
     pkgs.aria2
     pkgs.bluetuith
     pkgs.busybox
@@ -247,17 +246,19 @@
     pkgs.gparted
     pkgs.htop
     pkgs.ifuse
+    pkgs.inetutils
     pkgs.intel-gpu-tools
     pkgs.kdePackages.print-manager
     pkgs.libimobiledevice
     # pkgs.rnnoise-plugin
+    pkgs.rpi-imager
+    # pkgs.vbam
     pkgs.virt-manager
     # pkgs.wayland-protocols
     pkgs.wget
     pkgs.xdg-desktop-portal
     pkgs.xdg-desktop-portal-gnome
     pkgs.xwayland-satellite
-    # pkgs.vbam
   ];
 
   users.groups.wireshark = {
