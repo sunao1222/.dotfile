@@ -93,6 +93,12 @@
     userDirs = {
       enable = true;
     };
+    mimeApps = {
+      enable = true;
+      defaultApplications = {
+        "text/html" = "firefox.desktop";
+      };
+    };
   };
 
   programs = {
