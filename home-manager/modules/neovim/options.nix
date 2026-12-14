@@ -10,17 +10,18 @@
       };
     };
     opts = {
-      swapfile = false;
-      fileencoding = "utf-8";
-      number = true;
       cursorline = true;
-      guicursor = "n:blinkon0";
-      mouse = "";
-      list = true;
-      listchars = "tab:▸\\ ,eol:↲,space:･";
       expandtab = true;
-      tabstop = 2;
+      fileencoding = "utf-8";
+      guicursor = "n:blinkon0";
+      ignorecase = true;
+      listchars = "tab:▸\\ ,eol:↲,space:･";
+      list = true;
+      mouse = "";
+      number = true;
       shiftwidth = 2;
+      swapfile = false;
+      tabstop = 2;
     };
   };
 }
