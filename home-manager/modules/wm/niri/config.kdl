@@ -325,7 +325,7 @@ window-rule {
     match app-id=r#"pavucontrol$"#
     match title=r#"Trayscale$"#
     match title=r#"Network Manager$"#
-    match app-id=r#"Nautilus$"# title="^Open Files$"
+    match app-id=r#"dev.duxlabs.files"#
     match app-id=r#"ImageRoll$"#
     // match app-id=r#"PacketTracer"#
     match title=r#"mpv"#
