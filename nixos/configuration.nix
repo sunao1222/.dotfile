@@ -6,7 +6,6 @@
   config,
   lib,
   pkgs,
-  spkgs,
   username,
   nixosConfigurationName,
   ...

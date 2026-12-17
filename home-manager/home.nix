@@ -4,7 +4,6 @@
   config,
   username,
   pkgs,
-  spkgs,
   ...
 }:
 {

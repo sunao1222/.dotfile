@@ -2,7 +2,6 @@
   inputs,
   username,
   pkgs,
-  spkgs,
   ...
 }:
 let
@@ -61,7 +60,7 @@ in
     enable = true;
     theme = {
       name = "Tokyonight-Dark";
-      package = spkgs.tokyonight-gtk-theme;
+      package = pkgs.tokyonight-gtk-theme;
     };
     iconTheme = {
       name = "Adwaita";

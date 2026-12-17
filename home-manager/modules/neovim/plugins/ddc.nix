@@ -1,4 +1,4 @@
-{ pkgs, spkgs, ... }:
+{ pkgs, ... }:
 let
   ddc-vim = pkgs.vimUtils.buildVimPlugin {
     name = "ddc-vim";
