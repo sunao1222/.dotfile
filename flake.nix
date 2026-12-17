@@ -118,19 +118,19 @@
     };
     dux-greeter = {
       url = "github:duxlabs-dev/dux-greeter";
-      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     dux-search = {
       url = "github:duxlabs-dev/dux-search";
-      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     dux-calendar = {
       url = "github:duxlabs-dev/dux-calendar?ref=stable-2.0";
-      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     dux-files = {
       url = "github:duxlabs-dev/dux-files";
-      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     serpantinum = {
       url = "github:ilyamiro/serpantinum";
