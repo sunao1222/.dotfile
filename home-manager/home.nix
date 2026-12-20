@@ -82,11 +82,6 @@
     zathura
   ];
 
-  home.sessionVariables = {
-    TERMINAL = "${pkgs.wezterm}/bin/wezterm";
-    BROWSER = "${pkgs.firefox}/bin/firefox";
-  };
-
   xdg = {
     enable = true;
     userDirs = {
