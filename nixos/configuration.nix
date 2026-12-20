@@ -28,7 +28,7 @@
     ./modules/uwsm.nix
     ./modules/xremap.nix
   ]
-  ++ lib.optional (nixosConfigurationName == "miyo-chan") ./modules/dtv-nix;
+  ++ lib.optional (nixosConfigurationName == "miyo-chan") ./modules/dtv-nix.nix;
 
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
