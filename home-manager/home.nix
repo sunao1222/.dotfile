@@ -68,7 +68,6 @@
     notion-electron
     orca-slicer
     parsec-bin
-    pavucontrol
     picocom
     ranger
     remmina

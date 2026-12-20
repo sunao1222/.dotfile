@@ -45,4 +45,10 @@
     # jack.enable = true;
     pulse.enable = true;
   };
+    
+  environment.systemPackages = with pkgs; [
+    easyeffects
+    helvum
+    pwvucontrol
+  ];
 }
