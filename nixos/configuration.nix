@@ -167,7 +167,6 @@
 
   environment.systemPackages = [
     pkgs.aria2
-    pkgs.bluetuith
     pkgs.busybox
     pkgs.docker-compose
     pkgs.gnome-keyring
@@ -175,8 +174,6 @@
     pkgs.htop
     pkgs.ifuse
     pkgs.inetutils
-    pkgs.intel-gpu-tools
-    pkgs.kdePackages.print-manager
     pkgs.libimobiledevice
     # pkgs.rnnoise-plugin
     pkgs.rpi-imager
