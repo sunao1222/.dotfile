@@ -13,7 +13,6 @@
   imports = [
     ./modules/audio.nix
     ./modules/dbus.nix
-    ./modules/dtv-nix.nix
     ./modules/dux-greeter.nix
     ./modules/flatpak.nix
     ./modules/game.nix
@@ -28,7 +27,9 @@
     ./modules/udev.nix
     ./modules/uwsm.nix
     ./modules/xremap.nix
-  ];
+  ]
+  ++ lib.optional (nixosConfigurationName == "miyo-chan") ./modules/dtv-nix;
+
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
