@@ -58,13 +58,6 @@
     enable = true;
   };
 
-  services.desktopManager.cosmic.enable = true;
-
-  # Configure network proxy if necessary
-  # networking.proxy.default = "http://user:password@proxy:port/";
-  # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
-
-  # Select internationalisation properties.
   i18n = {
     defaultLocale = "ja_JP.UTF-8";
     extraLocaleSettings = {
@@ -191,8 +184,6 @@
     pkgs.virt-manager
     # pkgs.wayland-protocols
     pkgs.wget
-    pkgs.xdg-desktop-portal
-    pkgs.xdg-desktop-portal-gnome
     pkgs.xwayland-satellite
   ];
 
