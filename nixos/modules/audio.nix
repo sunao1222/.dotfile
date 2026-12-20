@@ -9,12 +9,22 @@
     package = pkgs.pipewire.override { bluezSupport = true; };
     extraConfig = {
       pipewire = {
+        # hires support
         "99-hires.conf" = {
           "context.properties" = {
             "default.clock.rate" = 96000;
             "default.clock.allowed-rates" = [ 96000 ];
             "default.clock.quantum" = 4096;
           };
+        };
+        # airplay support
+        "raop-discover.conf" = {
+          "context.modules" = [
+            {
+              "name" = "libpipewire-module-raop-discover";
+              "args" = {};
+            }
+          ];
         };
       };
       };
