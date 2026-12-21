@@ -2044,11 +2044,11 @@
       },
       "locked": {
         "dir": "nix",
-        "lastModified": 1797596385,
-        "narHash": "sha256-A0uuG4VG74+aTgSPN1/UMkSeCEt11rjSSGIgk5JhzdY=",
+        "lastModified": 1797815020,
+        "narHash": "sha256-zgubvyG2q1Gvu194KYidZVnjGAktfJp7l2LcHVd4CH0=",
         "owner": "wezterm",
         "repo": "wezterm",
-        "rev": "e832d45d26b047f17f607a567294bc98e1cbcf2e",
+        "rev": "d3ea91de7c80dbf1d4833c1e636ca4c9efe42630",
         "type": "github"
       },
       "original": {
