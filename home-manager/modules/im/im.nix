@@ -20,9 +20,6 @@
             "Groups/0/Items/0" = {
               "Name" = "skk";
             };
-            "Groups/0/Items/1" = {
-              "Name" = "keyboard-us";
-            };
           };
           "globalOptions" = {
             "Behavior" = {
