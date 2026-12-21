@@ -1,18 +1,14 @@
 {
   inputs,
-  username,
   pkgs,
   ...
 }:
-let
-  inherit (inputs.niri-scratchpad-flake.packages.${pkgs.stdenv.hostPlatform.system}) niri-scratchpad;
-in
 {
   imports = [
     ./dms/dms.nix
     ./niri/niri.nix
     # ./serpantinum/serpantinum.nix
-    ./walker/walker.nix
+    # ./walker/walker.nix
   ];
 
   # programs.waybar = {
@@ -23,10 +19,6 @@ in
   #   settings = import ./waybar.nix;
   #   style = builtins.readFile ./waybar.css;
   # };
-
-  programs.rofi = {
-    enable = true;
-  };
 
   systemd.user.services.polkit-gnome-authentication-agent-1 = {
     Unit = {
@@ -47,12 +39,10 @@ in
   };
 
   home.packages = [
-    niri-scratchpad
     # https://wiki.nixos.org/wiki/Secret_Service
     # pkgs.gcr_4
     # pkgs.polkit_gnome
     pkgs.wl-clipboard-rs
-    pkgs.valent
     pkgs.wl-mirror
   ];
 
@@ -72,24 +62,6 @@ in
     awww = {
       enable = true;
       package = inputs.awww.packages.${pkgs.stdenv.hostPlatform.system}.awww;
-    };
-  };
-
-  services = {
-    hyprpaper = {
-      enable = true;
-      settings = {
-        preload = [
-          "/home/${username}/Pictures/wallpaper/WhiteGlint.jpg"
-          "/home/${username}/Pictures/wallpaper/b-077.jpg"
-          "/home/${username}/Pictures/wallpaper/nix-wallpaper-stripes-logo.png"
-        ];
-        wallpaper = [
-          "eDP-1, /home/${username}/Pictures/wallpaper/nix-wallpaper-stripes-logo.png"
-          "DP-2, /home/${username}/Pictures/wallpaper/WhiteGlint.jpg"
-          "HDMI-A-1, /home/${username}/Pictures/wallpaper/nix-wallpaper-stripes-logo.png"
-        ];
-      };
     };
   };
 }
