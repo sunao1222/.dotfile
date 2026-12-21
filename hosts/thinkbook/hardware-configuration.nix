@@ -111,7 +111,11 @@
       ];
     };
   };
+  environment.systemPackages = with pkgs; [
+    intel-gpu-tools
+  ];
 
+  # bluetooth
   hardware = {
     bluetooth = {
       enable = true;
@@ -162,8 +166,4 @@
       };
     };
   };
-
-  environment.systemPackages = with pkgs; [
-    intel-gpu-tools
-  ];
 }
