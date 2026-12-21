@@ -68,9 +68,8 @@
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.cpu.intel.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
-  hardware.graphics = {
-    enable = true;
-  };
+
+  # nvidia GPU
   services.xserver.videoDrivers = [ "nvidia" ];
   hardware.nvidia = {
     modesetting.enable = true;
@@ -78,7 +77,7 @@
     nvidiaSettings = true;
     package = config.boot.kernelPackages.nvidiaPackages.stable;
   };
-  hardware.opengl = {
+  hardware.graphics = {
     enable = true;
     extraPackages = with pkgs; [
       nvidia-vaapi-driver
@@ -90,6 +89,7 @@
     MOZ_DISABLE_RDD_SANDBOX = 1;
   };
 
+  # bluetooth
   hardware = {
     bluetooth = {
       enable = true;
