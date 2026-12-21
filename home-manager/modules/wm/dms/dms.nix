@@ -1,4 +1,4 @@
-{ inputs, lib, pkgs, username, ... }:
+{ inputs, lib, pkgs, uname, ... }:
 {
   imports = [
     inputs.dms.homeModules.dank-material-shell
@@ -21,7 +21,7 @@
       githubHeatmapPlus = {
         enable = true;
         settings = {
-          username = "${username}";
+          username = "${uname}";
         };
       };
       audioFx.enable = true;

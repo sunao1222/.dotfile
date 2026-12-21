@@ -184,7 +184,7 @@
     inputs:
     let
       system = "x86_64-linux";
-      username = "sunao1222";
+      uname = "sunao1222";
       overlays = [
         inputs.nur.overlays.default
         inputs.niri-flake.overlays.niri
@@ -203,7 +203,7 @@
         thinkbook = inputs.nixpkgs.lib.nixosSystem {
           inherit system pkgs;
           specialArgs = {
-            inherit inputs username upkgs;
+            inherit inputs uname upkgs;
             nixosConfigurationName = "thinkbook";
           };
           modules = [
@@ -214,8 +214,8 @@
               home-manager = {
                 useGlobalPkgs = true;
                 useUserPackages = true;
-                extraSpecialArgs = { inherit inputs username upkgs; }; #If you want access to inputs in your home.nix
-                users.${username} = ./home-manager/home.nix; # replace <USERNAME> with your actual username
+                extraSpecialArgs = { inherit inputs uname upkgs; }; #If you want access to inputs in your home.nix
+                users.${uname} = ./home-manager/home.nix; # replace <USERNAME> with your actual username
               };
             }
           ];
@@ -223,7 +223,7 @@
         miyo-chan = inputs.nixpkgs.lib.nixosSystem {
           inherit system pkgs;
           specialArgs = {
-            inherit inputs username upkgs;
+            inherit inputs uname upkgs;
             nixosConfigurationName = "miyo-chan";
           };
           modules = [
@@ -234,8 +234,8 @@
               home-manager = {
                 useGlobalPkgs = true;
                 useUserPackages = true;
-                extraSpecialArgs = { inherit inputs username upkgs; }; #If you want access to inputs in your home.nix
-                users.${username} = ./home-manager/home.nix; # replace <USERNAME> with your actual username
+                extraSpecialArgs = { inherit inputs uname upkgs; }; #If you want access to inputs in your home.nix
+                users.${uname} = ./home-manager/home.nix; # replace <USERNAME> with your actual username
               };
             }
           ];
@@ -246,7 +246,7 @@
         myHome = inputs.home-manager.lib.homeManagerConfiguration {
           inherit pkgs;
           extraSpecialArgs = {
-            inherit inputs username upkgs;
+            inherit inputs uname upkgs;
           };
           modules = [
             ./home-manager/home.nix

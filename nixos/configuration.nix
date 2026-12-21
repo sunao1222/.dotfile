@@ -4,7 +4,7 @@
 {
   lib,
   pkgs,
-  username,
+  uname,
   nixosConfigurationName,
   ...
 }:
@@ -147,7 +147,7 @@
   };
 
   users.users = {
-    ${username} = {
+    ${uname} = {
       isNormalUser = true;
       shell = pkgs.zsh;
       createHome = true;

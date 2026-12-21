@@ -1,9 +1,9 @@
-{ config, username, ... }:
+{ config, uname, ... }:
 {
   # tailscale（VPN）を有効化
   services.tailscale = {
     enable = true;
-    extraSetFlags = [ "--operator=${username}" ];
+    extraSetFlags = [ "--operator=${uname}" ];
   };
 
   networking.firewall = {

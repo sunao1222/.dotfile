@@ -2,7 +2,7 @@
   inputs,
   lib,
   config,
-  username,
+  uname,
   pkgs,
   ...
 }:
@@ -41,9 +41,8 @@
   ];
 
 
-  home = rec {
-    inherit username;
-    homeDirectory = "/home/${username}";
+  home = {
+    homeDirectory = "/home/${uname}";
     stateVersion = "26.11";
   };
   programs.home-manager.enable = true;

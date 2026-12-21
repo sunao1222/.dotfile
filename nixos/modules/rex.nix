@@ -1,4 +1,4 @@
-{ inputs, username, ... }:
+{ inputs, uname, ... }:
 
 {
   imports = [
@@ -10,7 +10,7 @@
     # tailscaleServe.enable = true;
   };
 
-  users.users.${username} = {
+  users.users.${uname} = {
     extraGroups = [ "rex" ];
   };
 }
