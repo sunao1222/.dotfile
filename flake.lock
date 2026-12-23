@@ -1741,11 +1741,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797786577,
-        "narHash": "sha256-7THx/tXZltM01acdtc0TDlPHuIg238GcVvbJSk7rfk4=",
+        "lastModified": 1798008954,
+        "narHash": "sha256-qmW1zRlE11WeMVO1AZAUDIPPvoD0n1KOOMpo77X85UE=",
         "owner": "tangency-labs",
         "repo": "solidcraft",
-        "rev": "5ec1f8858f29938019026e703663be2d40a3863d",
+        "rev": "704e84bfe8c849bb4d7b359d62aa0d894c371739",
         "type": "github"
       },
       "original": {
