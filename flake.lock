@@ -327,11 +327,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1797727090,
-        "narHash": "sha256-jz8ao2n69wQyZggqigvJXMFsFKiVsWGxHc6eSch6YmA=",
+        "lastModified": 1797992364,
+        "narHash": "sha256-1yVSiab+Zp5gPjRA5m9RsXpGXRQkrlkRENcCwaWyx1E=",
         "owner": "yasamari",
         "repo": "dtv-nix",
-        "rev": "47823af826c5064e572549621b9a544b6fc8a1ee",
+        "rev": "37ac7c74f7b40183fa9028065b856dc10b23c959",
         "type": "github"
       },
       "original": {
