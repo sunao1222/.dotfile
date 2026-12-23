@@ -1425,11 +1425,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797781136,
-        "narHash": "sha256-fm3k5dMoAjy7LvLrhOji8/XJkveY9YicFBlnw82Ji3o=",
+        "lastModified": 1797939667,
+        "narHash": "sha256-vnqE9jWcEjFs6kpCy1zlcMbh0+v0MXFYKFFwdB5CT/c=",
         "owner": "openchamber",
         "repo": "openchamber",
-        "rev": "d6f6c4aab52d2766c6e36bf839e7e87d47be147a",
+        "rev": "8cab50514951bc64afa8215c029426ea51f373c2",
         "type": "github"
       },
       "original": {
